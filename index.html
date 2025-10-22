@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahfi</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color: #fff;
+        font-family: Arial, Helvetica, sans-serif;
+        color: black;
+    }
+    .layout{
+       display: grid;
+       grid-template-rows: auto, 1fr, auto ;
+       min-height: 100vh; 
+    }
+    header{
+        background-color: white;
+        padding: 20px,50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+    }
+    header h1{
+        font-size:1.2m ;
+        font-weight: bold;
+    }
+    nav a{
+        text-decoration: none;
+        color: black;
+        margin-left: 10px;
+        font-weight: 600;
+    }
+    nav a:hover{
+        color: blue;
+    }
+    main{
+        padding: 40px;
+
+    }
+    .intro{
+        display: grid;
+        grid-template-columns: 1fr 200px;
+
+    }
+    .intro_text h2{
+        font-size: 44px;
+        margin-bottom: 20px;
+        font-weight: 700;
+        color: #21243D;
+
+    }
+    .intro_text p{
+        margin-bottom: 20px;
+        color: #21243D;
+        size: 16px;
+    }
+    .intro_img{
+        width: 150px;
+        height:150px ;
+        border-radius: 50%;
+        justify-self: center;
+    }
+    .btn{
+        background-color:#FF6464 ;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+
+    }
+    .btn:hover{
+        background-color: #e15353;
+    }
+    .recent{
+       background-color: #EDF7FA; 
+       padding: 40px;
+       border-radius: 10px;
+       margin-bottom: 60px;
+       margin-top: 40px;
+    }
+    .recent_header{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        align-items: center;
+        background-color:#EDF7FA ;
+    }
+    .recent_header h3{
+        font-size: 1.2em;
+        background-color: #EDF7FA;
+    }
+    .recent_header a{
+        color: #00A8CC;
+        text-decoration: none;
+        font-weight: bold;
+        background-color: #EDF7FA;
+    }
+    .recent_cards{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        background-color: #EDF7FA;
+
+    }
+    .posting{
+        background-color: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .posting h4{
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .posting p{
+        color: #555;
+        font-size: 0.9em;
+    }
+    .meta {
+      font-size: 0.8em;
+      color: #777;
+      margin-bottom: 10px;
+    }
+    .future_works{
+        margin-bottom: 20px;
+        font-size: 1.3em;
+    }
+    .future_works h3{
+        font-size: 22px;
+        font-weight: 400;
+        margin: 20px;
+    }
+    .future{
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        gap: 20px;
+        align-items: start;
+        margin-bottom: 30px;
+    }
+    .future img{
+        width:180px;
+        height: 180px;
+        border-radius: 10px; 
+    }
+    .future h4{
+        margin-bottom: 5px;
+    }
+    .future p{
+        color: black;
+        font-size: 0.9em;
+    }
+    footer {
+      background-color: #fff;
+      padding: 30px 0;
+      text-align: center;
+      border-top: 1px solid #eee;
+    }
+    .socials a {
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.2em;
+    }
+
+    .socials a:hover {
+      color: #FF6464;
+    }
+    @media (max-width: 768px) {
+      .intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+        
+      }
+      .intro_text{
+        order: 2;
+      }
+      .intro_text{
+        order: 1;
+        max-width: 300px;
+      }
+      .future {
+        grid-template-columns: 1fr;
+      }
+    }
+
+</style>
+<body>
+    <div class="layout">
+        <header>
+            <h1>
+                Home
+            </h1>
+            <nav>
+                <a href="works.html">Works</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>  
+        </header>
+    <main>
+       <section class="intro">
+        <div class="intro_text">
+           <h2> Hi, aku kahfi<br>Mahasiswa Informatika</h2> 
+           <p> hobi saya adalah memancing dan bermaian roblox.<br>
+            Dan saya bercita cita bisa membuat game.
+            Saya mahasiswa di universitas harkat negeri, prodi saya D4 Teknik Informatika.</p>
+           <button class="btn">download resume</button>
+        </div>
+        <img src="profil.jpg" alt="" class="intro_img">
+       </section> 
+       
+       <section class="recent">
+        <div class="recent_header">
+          <h3>Recent posts</h3>
+          <a href="#">View all</a>
+        </div>
+        <div class="recent_cards">
+          <div class="posting">
+            <h4>Making a design system from scratch</h4>
+            <p class="meta">12 Feb 2020 | Design, Pattern</p>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+               Velit officia consequat duis enim velit mollit.</p>
+          </div>
+          <div class="posting">
+            <h4>Creating pixel perfect icons in Figma</h4>
+            <p class="meta">12 Feb 2020 | Figma, Icon Design</p>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+               Velit officia consequat duis enim velit mollit.</p>
+          </div>
+        </div>
+      </section>
+
+       <section class="future_works">
+        <h3>Featured works</h3>
+        <div class="future">
+          <img src="gambar1.jpg" alt="">
+          <div>
+            <h4>Designing Dashboards</h4>
+            <p>2020 • Dashboard</p>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+          </div>
+        </div>
+        <div class="future">
+          <img src="foto1.jpg" alt="">
+          <div>
+            <h4>Vibrant Portraits of 2020</h4>
+            <p>2018 • Illustration</p>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+          </div>
+        </div>
+        <div class="future">
+          <img src="gambar2.jpg" alt="">
+          <div>
+            <h4>36 Days of Malayalam type</h4>
+            <p>2018 • Typography</p>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+        <div class="social">
+          <a href="#">🌐</a>
+          <a href="#">🐦</a>
+          <a href="#">📸</a>
+          <a href="#">💼</a>
+        </div>
+        <p>Copyright ©2025 All rights reserved</p>
+      </footer>
+    </div>
+    
+</body>
+</html>

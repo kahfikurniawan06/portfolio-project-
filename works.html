@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irfan</title>
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff;
+      color: #333;
+    }
+
+    
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 10%;
+      background: white;
+    }
+
+    .nav a {
+      color: #333;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    .nav a:hover {
+      color: blue;
+    }
+
+    /* WORK SECTION */
+    .work {
+      padding: 60px 10%;
+    }
+
+    .work h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .post-item {
+      display: flex;
+      gap: 25px;
+      align-items: flex-start;
+      margin-bottom: 40px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .post-item img {
+      width: 220px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .post-item h4 {
+      font-size: 20px;
+      margin: 0 0 8px 0;
+    }
+
+    .post-item p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 10%;
+      color: #888;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .post-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .post-item img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <h2>Home</h2>
+    <nav>
+      <a href="works.html">Works</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="work">
+    <h2>Work</h2>
+
+    <article class="post-item">
+      <img src="gambar1.jpg" alt="Work 1">
+      <div>
+        <h4>Designing Dashboards</h4>
+        <p>2020 | Dashboard</p>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+      </div>
+    </article>
+
+    <article class="post-item">
+      <img src="foto1.jpg" alt="Work 2">
+      <div>
+        <h4>Vibrant Portraits of 2020</h4>
+        <p>2020 | Illustration</p>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+      </div>
+    </article>
+
+    <article class="post-item">
+      <img src="gambar2.jpg" alt="Work 3">
+      <div>
+        <h4>36 Days of Malaysian Type</h4>
+        <p>2020 | Typography</p>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+        <a href="#">💼</a>
+      </div>
+      <p>Copyright ©2025 All rights reserved</p>
+  </footer>
+</body>
+</html>

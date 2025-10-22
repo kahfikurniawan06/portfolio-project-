@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irfan</title>
+  <style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 10%;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    header h2 {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: blue;
+    }
+
+    
+    .contact {
+      max-width: 700px;
+      margin: 80px auto;
+      padding: 0 20px;
+      text-align: left;
+    }
+
+    .contact h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+      margin-top: 18px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 15px;
+      box-sizing: border-box;
+      transition: border 0.2s;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #e15353;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .btn {
+      background: #ff6b6b;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      padding: 14px;
+      margin-top: 25px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e15353;
+    }
+
+    
+    .contact-info {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 15px;
+      color: #444;
+    }
+
+    .contact-info p {
+      margin: 5px 0;
+    }
+
+    
+    .social {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .social a {
+      text-decoration: none;
+      color: #333;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+
+    .social a:hover {
+      color: #e15353;
+    }
+
+    
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding: 30px;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid #eee;
+    }
+
+    
+    @media (max-width: 600px) {
+      .contact {
+        margin: 50px 20px;
+      }
+
+      header {
+        padding: 20px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Home</h2>
+    <nav>
+        <a href="works.html">Works</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Hubungi Saya</h2>
+
+    <form>
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+
+      <label for="email">Alamat Email</label>
+      <input type="email" id="email" placeholder="Masukkan alamat email aktif" required>
+
+      <label for="subjek">Subjek / Keperluan</label>
+      <input type="text" id="subjek" placeholder="Contoh: Diskusi Proyek Baru">
+
+      <label for="pesan">Pesan Anda</label>
+      <textarea id="pesan" placeholder="Jelaskan kebutuhan Anda secara detail..." required></textarea>
+
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Atau hubungi saya langsung:</p>
+      <p><strong>Email:</strong> irfanmaulanasaputra19@gmail.com.com</p>
+      <p><strong>Telepon:</strong> +62 819-4535-4196</p>
+    </div>
+  </section>
+  <footer>
+    <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+        <a href="#">💼</a>
+      </div>
+      <p>Copyright ©2025 All rights reserved</p>
+  </footer>
+</body>
+</html>
